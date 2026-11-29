@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-12",
+  "updated": "2026-11-29",
   "settlements": [
     {
       "id": "google-assistant-privacy-2026",
@@ -1199,6 +1199,133 @@
       "url": "https://hvbatteryrepairsettlement.com/",
       "keywords": [],
       "noProofRequired": false
+    },
+    {
+      "id": "dental-intelligence-data-sharing-2026",
+      "name": "Dental Intelligence data sharing",
+      "eligibility": "People in the United States who used the LocalMed Portal to schedule, modify, or re-schedule an appointment between March 2022 and June 2025 and whose shared information was allegedly disclosed to Google or another third party.",
+      "payout": "Pro rata cash payment",
+      "deadline": "2027-01-25",
+      "url": "https://disettlement.com/",
+      "keywords": [],
+      "noProofRequired": false,
+      "aiDrafted": true
+    },
+    {
+      "id": "vanilla-gift-card-restitution-settlement-2026",
+      "name": "Vanilla gift card restitution settlement",
+      "eligibility": "California residents who bought a non-reloadable Vanilla Gift Card in California between Nov. 1, 2019 and Sept. 30, 2024, or received one as a gift, and lost funds to unauthorized transactions from package tampering.",
+      "payout": "Pro rata payment from a $1,525,000 restitution fund",
+      "deadline": "2027-02-19",
+      "url": "https://cagiftcardsettlement.com/",
+      "keywords": [],
+      "noProofRequired": false,
+      "aiDrafted": true
+    },
+    {
+      "id": "progressive-total-loss-insurance-claims-2026",
+      "name": "Progressive total loss insurance claims",
+      "eligibility": "Colorado residents with a first-party total-loss vehicle claim under a Progressive Direct policy (April 12, 2019–July 8, 2026) or Progressive Preferred policy (Dec 19, 2021–July 8, 2026) paid using a Mitchell report with a Projected Sold Adjustment.",
+      "payout": "68% of the PSA Impact Amount (2.75% of vehicle ACV for Direct; 2.25% for Preferred)",
+      "deadline": "2027-02-05",
+      "url": "https://www.cototallossclaim.com/",
+      "keywords": [],
+      "noProofRequired": false,
+      "aiDrafted": true
+    },
+    {
+      "id": "bigelow-tea-false-advertising-2026",
+      "name": "Bigelow tea \"Made in USA\" labels",
+      "eligibility": "Bought eligible Bigelow tea at a California retail store between Oct. 17, 2017 and July 31, 2023.",
+      "payout": "Up to $10 without proof of purchase, up to $20 with proof (pro rata)",
+      "deadline": "2027-02-08",
+      "url": "https://www.teaclassaction.com",
+      "keywords": [],
+      "noProofRequired": true
+    },
+    {
+      "id": "prime-healthcare-tracking-pixels-2026",
+      "name": "Prime Healthcare tracking pixels",
+      "eligibility": "Prime Healthcare patients who used its patient portal during the class period and were sent a settlement notice.",
+      "payout": "$20 cash for patient portal users",
+      "deadline": "2026-12-21",
+      "url": "https://www.phsettlement.com",
+      "keywords": [],
+      "noProofRequired": false
+    },
+    {
+      "id": "benworth-capital-data-breach-2026",
+      "name": "Benworth Capital data breach",
+      "eligibility": "Living individuals residing in the U.S. who were sent notice from Benworth Capital Partners LLC that their Private Information may have been impacted in the Data Incident of about May 18, 2025.",
+      "payout": "$50 estimated cash, or up to $5,000 for documented losses; plus credit monitoring",
+      "deadline": "2026-12-21",
+      "url": "https://benworthdatasettlement.com/",
+      "keywords": [],
+      "noProofRequired": false,
+      "aiDrafted": true
+    },
+    {
+      "id": "academy-mortgage-data-breach-2026",
+      "name": "Academy Mortgage data breach",
+      "eligibility": "People sent notice that their information was exposed in the 2023 Academy Mortgage data breach (claim uses the class member ID on the notice).",
+      "payout": "Up to $3,000 for documented losses",
+      "deadline": "2027-01-27",
+      "url": "https://www.academymortgagesettlement.com",
+      "keywords": [],
+      "noProofRequired": false
+    },
+    {
+      "id": "columbia-university-data-breach-2026",
+      "name": "Columbia University data breach",
+      "eligibility": "Individuals residing in the United States whose Private Information was compromised in the May 2025 Columbia University cyberattack and who were sent notice of it.",
+      "payout": "Up to $8,500 documented losses or pro rata cash payment; plus 2 years credit monitoring",
+      "deadline": "2027-01-21",
+      "url": "https://www.columbiauniversitydatasettlement.com/",
+      "keywords": [],
+      "noProofRequired": false,
+      "aiDrafted": true
+    },
+    {
+      "id": "ford-transit-trail-defective-wheel-wells-2026",
+      "name": "Ford Transit Trail wheel wells",
+      "eligibility": "Original owners or lessees of a 2023 or 2024 Ford Transit Trail bought or leased new for personal use before June 1, 2024.",
+      "payout": "$6,000 per qualifying vehicle",
+      "deadline": "2027-01-15",
+      "url": "https://www.fordtransittrailsettlement.com",
+      "keywords": [],
+      "noProofRequired": false
+    },
+    {
+      "id": "bank-of-america-efta-violation-2026",
+      "name": "Bank of America denied debit card disputes",
+      "eligibility": "Bank of America account holders whose claim for an unauthorized debit card or ATM transaction was denied between May 6, 2023 and July 14, 2026.",
+      "payout": "Pro rata share of a $2 million fund",
+      "deadline": "2026-12-11",
+      "url": "https://www.eftabankingsettlement.com",
+      "keywords": [],
+      "noProofRequired": false
+    },
+    {
+      "id": "colibri-group-video-privacy-2026",
+      "name": "Colibri Group Video Privacy",
+      "eligibility": "People who purchased or subscribed to prerecorded video products or services from Colibri Group websites (e.g., McKissock, Elite Learning) between October 25, 2022 and June 4, 2026.",
+      "payout": "Pro rata share of a $4.31 million fund",
+      "deadline": "2027-03-12",
+      "url": "https://www.cgvppaclassactionsettlement.com/",
+      "keywords": [],
+      "noProofRequired": false,
+      "aiDrafted": true
+    },
+    {
+      "id": "expressvpn-auto-renewal-2026",
+      "name": "ExpressVPN Auto-Renewal",
+      "eligibility": "California residents who bought an automatically renewing ExpressVPN subscription and paid at least one auto-renewal charge between September 15, 2022 and June 13, 2025.",
+      "payout": "Cash up to twice your total subscription charges during the class period",
+      "deadline": "2027-01-12",
+      "url": "https://www.marinvpnsettlement.com/",
+      "keywords": [],
+      "noProofRequired": false,
+      "aiDrafted": true
     }
   ]
 }
