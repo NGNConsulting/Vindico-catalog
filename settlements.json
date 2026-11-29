@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-24",
+  "updated": "2026-11-29",
   "settlements": [
     {
       "id": "google-assistant-privacy-2026",
@@ -1223,16 +1223,6 @@
       "aiDrafted": true
     },
     {
-      "id": "merrill-edge-retirement-cash-sweep-accounts-2026",
-      "name": "Merrill Edge retirement cash sweep accounts",
-      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
-      "payout": "REVIEW",
-      "deadline": "REVIEW",
-      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/39m-merrill-edge-retirement-cash-sweep-accounts-class-action-settlement/",
-      "keywords": [],
-      "noProofRequired": false
-    },
-    {
       "id": "progressive-total-loss-insurance-claims-2026",
       "name": "Progressive total loss insurance claims",
       "eligibility": "Colorado residents with a first-party total-loss vehicle claim under a Progressive Direct policy (April 12, 2019–July 8, 2026) or Progressive Preferred policy (Dec 19, 2021–July 8, 2026) paid using a Mitchell report with a Projected Sold Adjustment.",
@@ -1245,31 +1235,21 @@
     },
     {
       "id": "bigelow-tea-false-advertising-2026",
-      "name": "Bigelow tea false advertising",
-      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
-      "payout": "REVIEW",
-      "deadline": "REVIEW",
-      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2-5m-bigelow-tea-false-advertising-class-action-settlement/",
+      "name": "Bigelow tea \"Made in USA\" labels",
+      "eligibility": "Bought eligible Bigelow tea at a California retail store between Oct. 17, 2017 and July 31, 2023.",
+      "payout": "Up to $10 without proof of purchase, up to $20 with proof (pro rata)",
+      "deadline": "2027-02-08",
+      "url": "https://www.teaclassaction.com",
       "keywords": [],
-      "noProofRequired": false
-    },
-    {
-      "id": "lake-compounce-ticket-processing-fee-2026",
-      "name": "Lake Compounce ticket processing fee",
-      "eligibility": "REVIEW: closes in 0 day(s) (2026-11-24), too soon to be claimable once merged. Delete this entry if confirmed.",
-      "payout": "REVIEW",
-      "deadline": "REVIEW",
-      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/500k-lake-compounce-ticket-processing-fee-class-action-settlement/",
-      "keywords": [],
-      "noProofRequired": false
+      "noProofRequired": true
     },
     {
       "id": "prime-healthcare-tracking-pixels-2026",
       "name": "Prime Healthcare tracking pixels",
-      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
-      "payout": "REVIEW",
-      "deadline": "REVIEW",
-      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/prime-healthcare-tracking-pixels-class-action-settlement/",
+      "eligibility": "Prime Healthcare patients who used its patient portal during the class period and were sent a settlement notice.",
+      "payout": "$20 cash for patient portal users",
+      "deadline": "2026-12-21",
+      "url": "https://www.phsettlement.com",
       "keywords": [],
       "noProofRequired": false
     },
@@ -1285,35 +1265,14 @@
       "aiDrafted": true
     },
     {
-      "id": "nordstrom-job-listing-2026",
-      "name": "Nordstrom job listing",
-      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
-      "payout": "REVIEW",
-      "deadline": "REVIEW",
-      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/834000-nordstrom-job-listing-class-action-settlement/",
-      "keywords": [],
-      "noProofRequired": false
-    },
-    {
       "id": "academy-mortgage-data-breach-2026",
       "name": "Academy Mortgage data breach",
-      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
-      "payout": "REVIEW",
-      "deadline": "REVIEW",
-      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-9m-academy-mortgage-data-breach-class-action-settlement/",
+      "eligibility": "People sent notice that their information was exposed in the 2023 Academy Mortgage data breach (claim uses the class member ID on the notice).",
+      "payout": "Up to $3,000 for documented losses",
+      "deadline": "2027-01-27",
+      "url": "https://www.academymortgagesettlement.com",
       "keywords": [],
       "noProofRequired": false
-    },
-    {
-      "id": "fordham-university-covid-19-tuition-2026",
-      "name": "Fordham University COVID-19 tuition",
-      "eligibility": "Fordham students enrolled in at least one in-person class in Spring 2020 who paid tuition and/or Mandatory Fees for that semester and were still enrolled as of March 1, 2020.",
-      "payout": "Automatic pro rata share of a $2,549,490 fund; no claim form needed",
-      "deadline": "2026-12-14",
-      "url": "https://fordhamrefundlawsuit.com/",
-      "keywords": [],
-      "noProofRequired": false,
-      "aiDrafted": true
     },
     {
       "id": "columbia-university-data-breach-2026",
@@ -1328,21 +1287,21 @@
     },
     {
       "id": "ford-transit-trail-defective-wheel-wells-2026",
-      "name": "Ford Transit Trail defective wheel wells",
-      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
-      "payout": "REVIEW",
-      "deadline": "REVIEW",
-      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/ford-transit-trail-defective-wheel-wells-class-action-settlement/",
+      "name": "Ford Transit Trail wheel wells",
+      "eligibility": "Original owners or lessees of a 2023 or 2024 Ford Transit Trail bought or leased new for personal use before June 1, 2024.",
+      "payout": "$6,000 per qualifying vehicle",
+      "deadline": "2027-01-15",
+      "url": "https://www.fordtransittrailsettlement.com",
       "keywords": [],
       "noProofRequired": false
     },
     {
       "id": "bank-of-america-efta-violation-2026",
-      "name": "Bank of America EFTA violation",
-      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
-      "payout": "REVIEW",
-      "deadline": "REVIEW",
-      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2m-bank-of-america-efta-violation-class-action-settlement/",
+      "name": "Bank of America denied debit card disputes",
+      "eligibility": "Bank of America account holders whose claim for an unauthorized debit card or ATM transaction was denied between May 6, 2023 and July 14, 2026.",
+      "payout": "Pro rata share of a $2 million fund",
+      "deadline": "2026-12-11",
+      "url": "https://www.eftabankingsettlement.com",
       "keywords": [],
       "noProofRequired": false
     },
@@ -1350,7 +1309,7 @@
       "id": "colibri-group-video-privacy-2026",
       "name": "Colibri Group Video Privacy",
       "eligibility": "People who purchased or subscribed to prerecorded video products or services from Colibri Group websites (e.g., McKissock, Elite Learning) between October 25, 2022 and June 4, 2026.",
-      "payout": "$4,313,869",
+      "payout": "Pro rata share of a $4.31 million fund",
       "deadline": "2027-03-12",
       "url": "https://www.cgvppaclassactionsettlement.com/",
       "keywords": [],
