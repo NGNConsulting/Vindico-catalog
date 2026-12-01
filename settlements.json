@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "settlements": [
     {
       "id": "google-assistant-privacy-2026",
@@ -1323,6 +1323,70 @@
       "payout": "Cash up to twice your total subscription charges during the class period",
       "deadline": "2027-01-12",
       "url": "https://www.marinvpnsettlement.com/",
+      "keywords": [],
+      "noProofRequired": false,
+      "aiDrafted": true
+    },
+    {
+      "id": "sentry-insurance-underinsured-motorist-2026",
+      "name": "Sentry Insurance underinsured motorist",
+      "eligibility": "People who made an underinsured motorist claim from Oct 1, 2010 to Dec 31, 2022 under a New Mexico Sentry auto policy (effective before Jan 1, 2022) that was reduced by the at-fault driver's insurance payment.",
+      "payout": "Up to $25,000 per valid claim; other class members get an automatic check",
+      "deadline": "2027-01-08",
+      "url": "https://nmuimclasssettlement.com/",
+      "keywords": [],
+      "noProofRequired": false,
+      "aiDrafted": true
+    },
+    {
+      "id": "cornwell-quality-tools-data-breach-2026",
+      "name": "Cornwell Quality Tools data breach",
+      "eligibility": "People in the US whose information was potentially affected by the data incident Cornwell Quality Tools announced in September 2025, including everyone sent a notice letter.",
+      "payout": "$50 without proof, or up to $5,000 for documented losses and lost time, plus 2 years of identity monitoring",
+      "deadline": "2027-01-25",
+      "url": "https://www.cqtcybersettlement.com/",
+      "keywords": [],
+      "noProofRequired": true
+    },
+    {
+      "id": "doctors-imaging-group-data-breach-2026",
+      "name": "Doctors Imaging Group data breach",
+      "eligibility": "Living individuals residing in the United States whose Private Information may have been impacted in the Doctors Imaging Group data incident between November 5, 2024 and November 11, 2024.",
+      "payout": "Up to $2,500 for documented losses, plus 2 years of medical data monitoring",
+      "deadline": "2027-01-26",
+      "url": "https://digdatasettlement.com/",
+      "keywords": [],
+      "noProofRequired": false,
+      "aiDrafted": true
+    },
+    {
+      "id": "mixbook-discounts-2026",
+      "name": "Mixbook discounts",
+      "eligibility": "Consumers who bought one or more products advertised at a discount on mixbook.com while in California, Oregon or Washington from June 1, 2022 to March 1, 2026.",
+      "payout": "$12 cash with a claim; otherwise an automatic $12 mixbook.com credit",
+      "deadline": "2026-12-28",
+      "url": "https://www.mbpricingsettlement.com/",
+      "keywords": [],
+      "noProofRequired": true,
+      "aiDrafted": true
+    },
+    {
+      "id": "natera-genetic-screening-2026",
+      "name": "Natera Panorama and Horizon test billing",
+      "eligibility": "Patients billed more than $249 (Panorama) or $349 (Horizon) out of pocket for a Natera genetic screening test; those whose payment isn't in Natera's records must file a claim.",
+      "payout": "Up to $50 cash",
+      "deadline": "2027-05-03",
+      "url": "https://www.geneticscreeningtestsettlement.com/",
+      "keywords": [],
+      "noProofRequired": false
+    },
+    {
+      "id": "nyc-tlc-license-suspension-140m-class-action-2026",
+      "name": "NYC TLC driver license suspensions",
+      "eligibility": "Taxi or for-hire vehicle drivers whose licenses were suspended by the NYC TLC after a criminal arrest between June 28, 2003 and February 18, 2020.",
+      "payout": "Pro rata share of a $140 million fund based on days suspended (caps from $700 to $36,000)",
+      "deadline": "2026-12-28",
+      "url": "https://www.tlcsuspensionclaims.com/",
       "keywords": [],
       "noProofRequired": false,
       "aiDrafted": true
