@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "settlements": [
     {
       "id": "google-assistant-privacy-2026",
@@ -1387,6 +1387,121 @@
       "payout": "Pro rata share of a $140 million fund based on days suspended (caps from $700 to $36,000)",
       "deadline": "2026-12-28",
       "url": "https://www.tlcsuspensionclaims.com/",
+      "keywords": [],
+      "noProofRequired": false,
+      "aiDrafted": true
+    },
+    {
+      "id": "american-express-robocalls-2026",
+      "name": "American Express robocalls",
+      "eligibility": "People who received calls from or for American Express with a prerecorded or artificial voice about a credit card account that was not theirs.",
+      "payout": "Estimated about $100 per approved claim, from a $12 million settlement",
+      "deadline": "2027-01-21",
+      "url": "https://www.amextelephonesettlement.com/",
+      "keywords": [],
+      "noProofRequired": false,
+      "aiDrafted": true
+    },
+    {
+      "id": "legacy-professionals-data-breach-2026",
+      "name": "Legacy Professionals data breach",
+      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
+      "payout": "REVIEW",
+      "deadline": "REVIEW",
+      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/3-3m-legacy-professionals-data-breach-class-action-settlement/",
+      "keywords": [],
+      "noProofRequired": false
+    },
+    {
+      "id": "philly-pops-ticket-refund-2026",
+      "name": "Philly Pops ticket refund",
+      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
+      "payout": "REVIEW",
+      "deadline": "REVIEW",
+      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/200k-philly-pops-ticket-refund-class-action-settlement/",
+      "keywords": [],
+      "noProofRequired": false
+    },
+    {
+      "id": "johnson-controls-data-breach-2026",
+      "name": "Johnson Controls data breach",
+      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
+      "payout": "REVIEW",
+      "deadline": "REVIEW",
+      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-47m-johnson-controls-data-breach-class-action-settlement/",
+      "keywords": [],
+      "noProofRequired": false
+    },
+    {
+      "id": "upgrade-website-tracking-2026",
+      "name": "Upgrade website tracking",
+      "eligibility": "People who created an account and submitted an application through the Upgrade Sites between February 1, 2024 and October 30, 2026.",
+      "payout": "REVIEW",
+      "deadline": "2027-01-22",
+      "url": "https://www.upgradewebsitesettlement.com/",
+      "keywords": [],
+      "noProofRequired": false,
+      "aiDrafted": true
+    },
+    {
+      "id": "bath-fitter-data-breach-2026",
+      "name": "Bath Fitter data breach",
+      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
+      "payout": "REVIEW",
+      "deadline": "REVIEW",
+      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/bath-fitter-data-breach-class-action-settlement/",
+      "keywords": [],
+      "noProofRequired": false
+    },
+    {
+      "id": "winix-air-purifier-2026",
+      "name": "Winix air purifier",
+      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
+      "payout": "REVIEW",
+      "deadline": "REVIEW",
+      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/11m-winix-air-purifier-class-action-settlement/",
+      "keywords": [],
+      "noProofRequired": false
+    },
+    {
+      "id": "rtr-financial-services-robocalls-2026",
+      "name": "RTR Financial Services robocalls",
+      "eligibility": "People who received a prerecorded or artificial voice call to a cellular telephone number from RTR Financial Services.",
+      "payout": "Share of a $2,925,000 settlement fund",
+      "deadline": "2027-01-19",
+      "url": "https://rtrtcpasettlement.com/",
+      "keywords": [],
+      "noProofRequired": false,
+      "aiDrafted": true
+    },
+    {
+      "id": "nevro-data-breach-2026",
+      "name": "Nevro data breach",
+      "eligibility": "People in the United States whose personal information was accessed or exfiltrated in the Nevro Corp. data incident of November 21 to December 1, 2024.",
+      "payout": "$35 cash ($60 if California resident), up to $2,500 documented losses, 24 months credit monitoring",
+      "deadline": "2026-12-22",
+      "url": "https://nevrocorpdataincidentsettlement.com/",
+      "keywords": [],
+      "noProofRequired": false,
+      "aiDrafted": true
+    },
+    {
+      "id": "genesys-hotline-privacy-2026",
+      "name": "Genesys Hotline Privacy",
+      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
+      "payout": "$390",
+      "deadline": "2027-01-29",
+      "url": "https://classactionbuddy.com/settlements/genesys-hotline-privacy-settlement-california/",
+      "keywords": [],
+      "noProofRequired": false
+    },
+    {
+      "id": "bigelow-tea-manufactured-in-the-usa-2026",
+      "name": "Bigelow Tea Manufactured in the USA",
+      "eligibility": "People who bought certain 18/20 count boxes of Bigelow tea labeled \"Manufactured in the USA 100% American Family Owned\" at a California retail store from October 17, 2017 to July 31, 2023.",
+      "payout": "$10",
+      "deadline": "2027-02-08",
+      "url": "https://www.teaclassaction.com/",
       "keywords": [],
       "noProofRequired": false,
       "aiDrafted": true
