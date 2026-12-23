@@ -148,6 +148,14 @@ def main() -> int:
         print("ERROR: top-level 'settlements' is missing or not a list", file=sys.stderr)
         return 1
 
+    # Optional forced-update floor read by app v14+ (ForcedUpdate.kt). Must be a
+    # whole number between 1 and 100000; anything else is ignored by the app, so
+    # fail here instead of shipping a value that silently does nothing.
+    if "minVersionCode" in catalog:
+        mv = catalog["minVersionCode"]
+        if isinstance(mv, bool) or not isinstance(mv, int) or not 1 <= mv <= 100_000:
+            errors.append(f"minVersionCode must be a whole number 1..100000, got {mv!r}")
+
     settlements = catalog["settlements"]
     seen_ids, seen_urls = {}, {}
 
