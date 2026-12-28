@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-28",
   "settlements": [
     {
       "id": "google-assistant-privacy-2026",
@@ -1550,6 +1550,78 @@
       "url": "https://www.abprivacysettlement.com/",
       "keywords": [],
       "noProofRequired": true
+    },
+    {
+      "id": "oceanfirst-bank-overdraft-fees-2026",
+      "name": "OceanFirst Bank overdraft fees",
+      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
+      "payout": "REVIEW",
+      "deadline": "REVIEW",
+      "url": "https://topclassactions.com/lawsuit-settlements/875k-oceanfirst-bank-overdraft-fees-class-action-settlement/",
+      "keywords": [],
+      "noProofRequired": false
+    },
+    {
+      "id": "krave-kratom-2026",
+      "name": "Krave kratom",
+      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
+      "payout": "REVIEW",
+      "deadline": "REVIEW",
+      "url": "https://topclassactions.com/lawsuit-settlements/8-9m-krave-kratom-class-action-settlement/",
+      "keywords": [],
+      "noProofRequired": false
+    },
+    {
+      "id": "baltimore-medical-system-data-breach-2026",
+      "name": "Baltimore Medical System data breach",
+      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
+      "payout": "REVIEW",
+      "deadline": "REVIEW",
+      "url": "https://topclassactions.com/lawsuit-settlements/baltimore-medical-system-data-breach-class-action-settlement/",
+      "keywords": [],
+      "noProofRequired": false
+    },
+    {
+      "id": "toyota-rav4-lexus-power-cable-2026",
+      "name": "Toyota RAV4, Lexus power cable",
+      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
+      "payout": "REVIEW",
+      "deadline": "2028-03-27",
+      "url": "https://toyotaconnectorsettlement.com/",
+      "keywords": [],
+      "noProofRequired": false,
+      "aiDrafted": true
+    },
+    {
+      "id": "honda-denso-fuel-pump-2026",
+      "name": "Honda, Denso fuel pump",
+      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
+      "payout": "REVIEW",
+      "deadline": "REVIEW",
+      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/honda-denso-fuel-pump-class-action-settlement/",
+      "keywords": [],
+      "noProofRequired": false
+    },
+    {
+      "id": "bigelow-tea-manufactured-in-the-usa-2026",
+      "name": "Bigelow Tea Manufactured in the USA",
+      "eligibility": "REVIEW: verify on official administrator site and describe who qualifies.",
+      "payout": "$10",
+      "deadline": "2027-02-08",
+      "url": "https://classactionbuddy.com/settlements/bigelow-tea-made-in-usa-settlement/",
+      "keywords": [],
+      "noProofRequired": false
+    },
+    {
+      "id": "eyecare-partners-2026",
+      "name": "EyeCare Partners",
+      "eligibility": "People whose Private Information was potentially accessed in the EyeCare Partners, LLC data incident that occurred between December 3, 2024, and January 28, 2025.",
+      "payout": "$50 cash payment or up to $3,000 documented losses; free medical monitoring",
+      "deadline": "2027-01-26",
+      "url": "https://www.eyecarepartnerssettlement.com/",
+      "keywords": [],
+      "noProofRequired": false,
+      "aiDrafted": true
     }
   ]
 }
